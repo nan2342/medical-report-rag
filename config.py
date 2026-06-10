@@ -7,7 +7,7 @@ class ConfigManager:
     
     # 默认配置值
     DEFAULT_CONFIG = {
-        'API_KEY': '01cc99cdb4644fdba78e9f65ad3af3dd.dusMxmd50tCbmtUr',
+        'API_KEY': '',  # 在 .env 文件中配置
         'MODEL': 'glm-4.5-air',
         'TEMPERATURE': 0.7,
         'BASE_URL': 'https://open.bigmodel.cn/api/paas/v4/',
